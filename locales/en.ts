@@ -6,7 +6,7 @@ export default {
     description: 'Hi, I’m Ivan Kushnerchuk — a frontend developer. I turn complex challenges into clear, expressive and enjoyable digital products.',
     projectsCta: 'Explore projects', aboutCta: 'A little about me', introLabel: 'A LITTLE ABOUT ME',
     intro: 'Commercial experience with <b>Vue.js</b>, a strong foundation in <b>TypeScript</b>, and curiosity about the details that make a great product.',
-    allProjects: 'ALL PROJECTS · 01—08', heading: 'Made with <span class="serif-accent">curiosity.</span>', projectsPage: 'All projects',
+    allProjects: 'ALL PROJECTS · 01—09', heading: 'Made with <span class="serif-accent">curiosity.</span>', projectsPage: 'All projects',
     scrollHint: 'SCROLL THE PAGE TO EXPLORE THE PROJECTS', trackAria: 'Project gallery controlled by page scrolling', progressAria: 'Project gallery progress',
     philosophy: 'MY PHILOSOPHY', statement: 'A good interface is one where <span>everything is in its place</span>, without the user having to think about it.', experience: 'My experience', art: 'Abstract artwork showing Vue/Nuxt and Next/React',
   },
@@ -34,6 +34,7 @@ export default {
   notFound: { title: 'Looks like this page<br><span class="serif-accent">is still empty.</span>', eyebrow: '404 — PAGE NOT FOUND', home: 'Go home' },
   skills: { groups: ['Frontend core', 'Frameworks & ecosystems', 'Styling & UI', 'Animation & graphics', 'Forms & validation', 'Backend & APIs', 'Development tools', 'Testing', 'AI & modern integrations'] },
   projects: {
+    'google-forms-lite-clone': { category: 'Form builder · React', description: 'A lightweight Google Forms style builder for creating and sharing surveys.', longDescription: 'A web app for creating forms and collecting responses through a simple interface inspired by Google Forms.' },
     shopflow: {
       category: 'Fullstack inventory platform · Laravel + React',
       description: 'An inventory and warehouse management system: transactional stock levels, inter-warehouse transfers, physical counts, purchase orders, reports, and role-based access.',

@@ -16,7 +16,15 @@ export interface PortfolioProject {
 
 export const projects: PortfolioProject[] = [
   {
-    slug: 'shopflow', number: '01', name: 'ShopFlow', category: 'Fullstack-облік складу · Laravel + React',
+    slug: 'google-forms-lite-clone', number: '01', name: 'Google Forms Lite Clone', category: 'Form builder · React',
+    description: 'Легкий конструктор форм у стилі Google Forms для створення й поширення опитувань.',
+    longDescription: 'Вебзастосунок для створення форм і збору відповідей із простим інтерфейсом у стилі Google Forms.',
+    liveUrl: 'https://google-forms-lite-clone-client-nine.vercel.app/',
+    repoUrl: 'https://github.com/KushnerchukIvan/Google-Forms-Lite-Clone',
+    stack: ['React', 'TypeScript', 'Vite'], accent: 'blue', mark: 'G',
+  },
+  {
+    slug: 'shopflow', number: '02', name: 'ShopFlow', category: 'Fullstack-облік складу · Laravel + React',
     description: 'Система обліку складу та товарних запасів: транзакційні залишки, переміщення між складами, інвентаризація, замовлення постачальникам, звіти й рольовий доступ.',
     longDescription: 'ShopFlow — повноцінна fullstack-система обліку складу для малого та середнього бізнесу, яку я спроєктував і зібрав від схеми бази даних до інтерфейсу. Продукт закриває повний цикл роботи зі складом: автентифікація з рольовим доступом, каталог товарів і постачальників, залишки, переміщення між складами, інвентаризація, закупівлі, звіти й адміністрування.',
     details: [
@@ -36,7 +44,7 @@ export const projects: PortfolioProject[] = [
     stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS 4', 'React Router', 'TanStack Query', 'Zustand', 'Axios', 'React Hook Form', 'Zod', 'Recharts', 'Sonner', 'Laravel 13', 'PHP 8.3', 'Sanctum', 'Eloquent ORM', 'PostgreSQL 17', 'Redis 7', 'Docker', 'Nginx', 'PHPUnit', 'Vitest', 'Playwright', 'OpenAPI'], accent: 'sand', mark: 'S',
   },
   {
-    slug: 'ai-semantic-search', number: '02', name: 'AI Semantic Search', category: 'AI-powered search · Next.js',
+    slug: 'ai-semantic-search', number: '03', name: 'AI Semantic Search', category: 'AI-powered search · Next.js',
     description: 'Пошук по базі знань React і Next.js звичайною мовою з миттєвими результатами та потоковим поясненням від AI.',
     longDescription: 'Застосунок поєднує локальний пошук по невеликій базі знань із генеративним поясненням релевантності результатів. Пошукові збіги відображаються одразу, а відповідь AI надходить потоком через Ollama та Vercel AI SDK. Інтерфейс побудований на Next.js і React.',
     liveUrl: 'https://ai-powered-frontend-feature.vercel.app/',
@@ -44,7 +52,7 @@ export const projects: PortfolioProject[] = [
     stack: ['Next.js 15', 'React 19', 'TypeScript', 'Vercel AI SDK', '@ai-sdk/react', 'ai-sdk-ollama', 'Ollama', 'Tailwind CSS 3', 'Lucide'], accent: 'violet', mark: 'AI',
   },
   {
-    slug: 'fingrunt', number: '03', name: 'FinGrunt', category: 'Financial literacy · React',
+    slug: 'fingrunt', number: '04', name: 'FinGrunt', category: 'Financial literacy · React',
     description: 'Інтерактивний застосунок із фінансової грамотності: уроки, практичні калькулятори та інструменти для планування бюджету.',
     longDescription: 'Освітній вебзастосунок, що поєднує короткі уроки з тестами та практичні інструменти для роботи з особистими фінансами. Дашборд показує доходи, витрати й заощадження; користувач може вести транзакції, встановлювати місячні бюджети, переглядати підказки на основі своїх даних і користуватися шістьма фінансовими калькуляторами. Інтерфейс доступний українською та англійською, а дані зберігаються локально в браузері.',
     liveUrl: 'https://fin-grunt-b5xgachzj-kushnerchukivans-projects.vercel.app/',
@@ -52,21 +60,21 @@ export const projects: PortfolioProject[] = [
     stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS 4', 'React Router', 'Zustand', 'React Hook Form', 'Zod', 'Recharts', 'i18next', 'Lucide'], accent: 'lime', mark: 'F',
   },
   {
-    slug: 'uptowin', number: '04', name: 'Uptowin', category: 'Digital experience · Nuxt 3',
+    slug: 'uptowin', number: '05', name: 'Uptowin', category: 'Digital experience · Nuxt 3',
     description: 'Яскравий ігровий досвід із виразною айдентикою, динамічними переходами та увагою до кожної взаємодії.',
     longDescription: 'Практичний проєкт, у якому поєдналися сучасний стек Vue та Nuxt, адаптивний дизайн, локалізація й motion-дизайн. У фокусі — цілісний візуальний напрям, швидкий інтерфейс і послідовний досвід на різних екранах.',
     liveUrl: 'https://uptowin-m1jwp3dhs-kushnerchukivans-projects.vercel.app/',
     stack: ['Vue 3', 'Nuxt 3', 'TypeScript', 'Pinia', 'GSAP', 'Swiper', 'SCSS', 'i18next', 'Axios', 'Yup'], accent: 'lime', mark: 'U',
   },
   {
-    slug: 'flowboard', number: '05', name: 'Flowboard', category: 'Product UI · Nuxt 3',
+    slug: 'flowboard', number: '06', name: 'Flowboard', category: 'Product UI · Nuxt 3',
     description: 'Концепт командного робочого простору для проєктів, завдань і щоденної командної роботи.',
     longDescription: 'Багатосторінковий продукт із дашбордом, дошкою завдань та інструментами керування командою. Проєкт допоміг поглибити практику з Vue 3 Composition API, Nuxt, Pinia, типізацією та компонентною архітектурою.',
     liveUrl: 'https://flowboard-6gdk5qb28-kushnerchukivans-projects.vercel.app/auth',
     stack: ['Vue 3', 'Nuxt 3', 'TypeScript', 'Pinia', 'SCSS', 'GraphQL', 'Nuxt Image', 'JWT'], accent: 'blue', mark: 'F',
   },
   {
-    slug: 'library', number: '06', name: 'Library Authors', category: 'CRUD application · Angular',
+    slug: 'library', number: '07', name: 'Library Authors', category: 'CRUD application · Angular',
     description: 'Інтерфейс для керування авторами бібліотеки з повним циклом створення й редагування записів.',
     longDescription: 'Навчальний CRUD-застосунок, побудований у межах навчання в CyberBionic Systematics. В інтерфейсі реалізовано роботу зі списком авторів і основними операціями керування даними.',
     liveUrl: 'https://kushnerchukivan.github.io/library/authors',
@@ -74,7 +82,7 @@ export const projects: PortfolioProject[] = [
     stack: ['Angular 21', 'Angular CDK', 'Bootstrap', 'RxJS', 'TypeScript', 'REST API'], accent: 'orange', mark: 'L',
   },
   {
-    slug: 'ai-job-search', number: '07', name: 'AI Job Search', category: 'AI product · Angular',
+    slug: 'ai-job-search', number: '08', name: 'AI Job Search', category: 'AI product · Angular',
     description: 'Експеримент із пошуком вакансій, що поєднує генеративний AI та дані з пошукових сервісів.',
     longDescription: 'Навчальний портфоліо-проєкт із Angular, Gemini API та SerpAPI. Досліджує, як інтегрувати зовнішні сервіси в зрозумілий користувацький сценарій пошуку роботи.',
     liveUrl: 'https://ai-job-search-umber.vercel.app/',
@@ -82,7 +90,7 @@ export const projects: PortfolioProject[] = [
     stack: ['Angular 21', 'TypeScript', 'RxJS', 'Gemini API', 'SerpAPI'], accent: 'violet', mark: 'A',
   },
   {
-    slug: 'job-finder-backend', number: '08', name: 'Job Finder API', category: 'Backend API · Node.js',
+    slug: 'job-finder-backend', number: '09', name: 'Job Finder API', category: 'Backend API · Node.js',
     description: 'Backend для пошуку вакансій: збирає результати пошуку та використовує AI, щоб відфільтрувати релевантні пропозиції.',
     longDescription: 'REST API на Express.js, що отримує результати вакансій через SerpAPI та передає їх Gemini для відбору релевантних позицій. Конфігурація сервісів і ключів винесена в середовище, а API доступний клієнтському застосунку через HTTP endpoints.',
     repoUrl: 'https://github.com/KushnerchukIvan/job-finder-backend',
