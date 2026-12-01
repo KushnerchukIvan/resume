@@ -39,7 +39,7 @@ export const projects: PortfolioProject[] = [
     slug: 'ai-semantic-search', number: '02', name: 'AI Semantic Search', category: 'AI-powered search · Next.js',
     description: 'Пошук по базі знань React і Next.js звичайною мовою з миттєвими результатами та потоковим поясненням від AI.',
     longDescription: 'Застосунок поєднує локальний пошук по невеликій базі знань із генеративним поясненням релевантності результатів. Пошукові збіги відображаються одразу, а відповідь AI надходить потоком через Ollama та Vercel AI SDK. Інтерфейс побудований на Next.js і React.',
-    liveUrl: 'https://ai-powered-frontend-feature-njxjoq50d-kushnerchukivans-projects.vercel.app/',
+    liveUrl: 'https://ai-powered-frontend-feature.vercel.app/',
     repoUrl: 'https://github.com/KushnerchukIvan/Ai-Powered-Frontend-Feature',
     stack: ['Next.js 15', 'React 19', 'TypeScript', 'Vercel AI SDK', '@ai-sdk/react', 'ai-sdk-ollama', 'Ollama', 'Tailwind CSS 3', 'Lucide'], accent: 'violet', mark: 'AI',
   },
